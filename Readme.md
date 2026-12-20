@@ -1,1 +1,1 @@
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gibrandevlab&layout=compact&langs_count=16)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gibrandevlab&layout=compact&langs_count=16&hide=javascript,html,css)
